@@ -1,0 +1,25 @@
+{
+  "name": "Joe's Cafe",
+  "short_name": "Joe's Cafe",
+  "start_url": "/joes-cafe-preview/",
+  "display": "browser",
+  "background_color": "#FFFCF6",
+  "theme_color": "#FFC12E",
+  "icons": [
+    {
+      "src": "/joes-cafe-preview/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/joes-cafe-preview/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/joes-cafe-preview/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
